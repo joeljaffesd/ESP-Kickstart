@@ -1,0 +1,15 @@
+# ESP-IDF build output
+build/
+
+# Downloaded component dependencies (like node_modules)
+managed_components/
+
+# Generated from sdkconfig.defaults on first build — do not commit
+# Committing this causes stale config bugs when sdkconfig.defaults changes
+sdkconfig
+
+# macOS
+.DS_Store
+
+# Clangd index cache
+.cache/
